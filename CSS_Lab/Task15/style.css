@@ -1,0 +1,6 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+h1, p { color: #374151; }
+#main { color: #7c3aed; }
+.demo .intro { color: #0f766e; }
+.menu > li { color: #c2410c; }
+input[type="text"] { border: 2px solid #22c55e; padding: 8px; }
